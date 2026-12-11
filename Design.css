@@ -146,6 +146,14 @@ img{
     max-width: 70px;
     max-height: 70px;
 }
+.container_Comp a.tableau-image {
+    display: block;
+    width: 100%;
+    max-width: 1191px;
+    max-height: none;
+    height: auto;
+    margin: 0 auto;
+}
 .Competences_Card {
     padding-top: 5px;
     display: inline-block;
